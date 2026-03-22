@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="WordCount/WordCount.vcxproj" />
+  <Project Path="WordCount/WordCount.vcxproj" Id="11bf98cb-5213-4e56-bde7-bcdab37e7f6d" />
 </Solution>
