@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+
+# Build
+Debug/
+Release/
+x64/
+*.obj
+*.exe
+
+# Others
+*.log

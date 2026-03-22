@@ -1,0 +1,18 @@
+hello,world
+
+this  is   a test
+
+,leading comma
+trailing comma,
+
+multiple,,,commas
+
+tabs	and	spaces mix
+
+thi#,that
+
+singleword
+
+   surrounded by spaces   
+
+end
